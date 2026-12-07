@@ -147,10 +147,10 @@ done < "$scratch/layout"
 (("${#selected_outputs[@]}" > 0))
 "$cli" translate-batch \
     --package-prefix io.github.kotlinmania.pydantic \
-    --source-root "$source_root"
-    --external-root "annotated_types:io.github.kotlinmania.annotatedtypes=$root/../kmpy-annotated-types/tmp/annotated_types-0.8.0/annotated_types"
-    --external-root "pydantic_core:io.github.kotlinmania.pydanticcore=$root/../kmpy-pydantic-core/tmp/pydantic_core-2.50.5/python/pydantic_core"
-    --external-root "typing_extensions:io.github.kotlinmania.typingextensions=$root/../kmpy-typing-extensions/tmp/typing_extensions-4.16.0/src"
+    --source-root "$source_root" \
+    --external-root "annotated_types:io.github.kotlinmania.annotatedtypes=$root/../kmpy-annotated-types/tmp/annotated_types-0.8.0/annotated_types" \
+    --external-root "pydantic_core:io.github.kotlinmania.pydanticcore=$root/../kmpy-pydantic-core/tmp/pydantic_core-2.50.5/python/pydantic_core" \
+    --external-root "typing_extensions:io.github.kotlinmania.typingextensions=$root/../kmpy-typing-extensions/tmp/typing_extensions-4.16.0/src" \
     --external-root "typing_inspection:io.github.kotlinmania.typinginspection=$root/../kmpy-typing-inspection/tmp/typing_inspection-0.4.5/src/typing_inspection" \
     --output-root "$scratch" \
     --provenance-prefix "$provenance_prefix" \
